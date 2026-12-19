@@ -1,0 +1,7 @@
+[Unit]
+Description=Lumen clock and record
+PartOf=graphical-session.target
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/share/lumen/vinyl.py
+Restart=on-failure
+RestartSec=3

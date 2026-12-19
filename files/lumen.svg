@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+ <defs>
+  <radialGradient id="glass" cx=".35" cy=".13" r="1">
+   <stop stop-color="#45222e"/><stop offset="1" stop-color="#100e15"/>
+  </radialGradient>
+  <linearGradient id="silver" x1="0" x2="1" y1="0" y2="1">
+   <stop stop-color="#fff6ef"/><stop offset="1" stop-color="#aca3ab"/>
+  </linearGradient>
+ </defs>
+ <rect x="4" y="4" width="120" height="120" rx="33" fill="url(#glass)" stroke="#68545c" stroke-width="2"/>
+ <g fill="none" stroke="url(#silver)" stroke-width="2.3" transform="translate(64 64) rotate(-32)">
+  <ellipse rx="49" ry="20" stroke="#fd7795" stroke-width="3"/>
+  <ellipse rx="49" ry="21" transform="rotate(60)"/>
+  <ellipse rx="49" ry="19" transform="rotate(120)"/>
+ </g>
+ <path d="M64 43Q66 62 81 64Q66 66 64 85Q62 66 47 64Q62 62 64 43" fill="#ff809c"/>
+ <circle cx="102" cy="33" r="4" fill="#fff6ef"/>
+</svg>

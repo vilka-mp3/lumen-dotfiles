@@ -1,0 +1,5 @@
+[Unit]
+Description=Update Lumen colors
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/lumen sync

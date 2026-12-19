@@ -1,0 +1,78 @@
+/* Each diamond marks an occupied desktop. The current frame opens into a tab. */
+window#waybar.left {
+  background-color: alpha(@B@, @OP@);
+  background-image: linear-gradient(175deg, alpha(@A@,.055), transparent 34%, transparent 76%, alpha(@D@,.075));
+  border-right: 1px solid alpha(@F@,.13);
+  border-radius: 0;
+  color: @F@;
+}
+window#waybar.left #workspaces, window#waybar.left #mini, window#waybar.left #custom-power-menu,
+window#waybar.left #memory, window#waybar.left #custom-launcher, window#waybar.left #network,
+window#waybar.left #idle_inhibitor,window#waybar.left #pulseaudio,window#waybar.left #custom-desk,
+window#waybar.left #custom-walls,window#waybar.left #custom-brightness,
+window#waybar.left #custom-swaync,window#waybar.left #custom-tray-toggle,window#waybar.left #tray,
+window#waybar.left #cpu,window#waybar.left #custom-codex,window#waybar.left #custom-weather {
+  background: @ISLAND@; color:@F@;
+  margin:2px 4px; padding:6px 0; min-width:38px; border-radius:9px;
+  transition: background-color @MS@ms ease, color @MS@ms ease;
+}
+window#waybar.left #custom-launcher {padding:10px 0 7px; color:@A@;font-size:22px;}
+window#waybar.left #workspaces {
+  background-image:linear-gradient(to right,transparent 48%,alpha(@A@,.28) 49%,alpha(@A@,.28) 51%,transparent 52%);
+  padding:0; margin:9px 4px;
+}
+window#waybar.left #workspaces button {
+  min-height:23px; margin:2px 4px; padding:0; min-width:28px; border-radius:4px;
+  background: @B@; color:@F@; box-shadow:inset 2px 0 @D@;
+  transition: all @MS@ms ease-in-out;
+}
+window#waybar.left #workspaces button.empty {
+  color: alpha(@F@,.63); box-shadow:none; background:@B@;
+}
+window#waybar.left #workspaces button label {font-family:"Noto Serif";font-size:12px;font-weight:500;}
+window#waybar.left #workspaces button.active {
+  background:@A@;color:@B@; min-height:35px; margin:1px 3px; border-radius:14px 3px 14px 3px;
+  box-shadow:inset 0 0 0 1px alpha(@F@,.23);
+}
+window#waybar.left #workspaces button.active label {font-weight:800;font-style:italic;}
+window#waybar.left #workspaces button:hover {background:@D@;color:@B@;min-height:31px;}
+window#waybar.left #workspaces button.urgent {background:@R@;color:@B@;}
+window#waybar.left #clock {
+  font-family:"Noto Serif";font-size:18px;font-weight:600; color:@A@;
+  background:alpha(@P@,.91);border-radius:18px 18px 5px 5px;
+  margin:4px;min-width:38px;padding:10px 0;
+  box-shadow:inset 0 1px alpha(@A@,.75);
+}
+window#waybar.left #custom-lumen {
+  font-family:"DejaVu Sans";font-size:24px;
+  color:@A@;background-color:alpha(@A@,.09);
+  border-radius:5px 5px 18px 18px;
+  margin:0 4px 7px;padding:3px 0 7px;
+  min-width:38px;
+  box-shadow:inset 0 -1px alpha(@A@,.68);
+  transition: all @MS@ms ease-in-out;
+}
+window#waybar.left #mini button#transport {border-radius:16px;}
+window#waybar.left #mini {padding:4px 0;background-color:alpha(@P@,.75);border-radius:18px;}
+window#waybar.left #custom-lumen:hover,window#waybar.left #custom-launcher:hover,
+window#waybar.left #custom-power-menu:hover,window#waybar.left #custom-swaync:hover,
+window#waybar.left #memory:hover, window#waybar.left #network:hover,
+window#waybar.left #idle_inhibitor:hover,window#waybar.left #pulseaudio:hover,window#waybar.left #custom-desk:hover,
+window#waybar.left #custom-walls:hover,window#waybar.left #custom-brightness:hover,
+window#waybar.left #custom-tray-toggle:hover,window#waybar.left #cpu:hover,window#waybar.left #clock:hover {
+  background:@A@;color:@B@;
+}
+window#waybar.left #custom-power-menu {font-size:17px;color:@A@;margin-bottom:9px;}
+window#waybar.left #network.disconnected,window#waybar.left #pulseaudio.muted,
+window#waybar.left #pulseaudio.microphone.source-muted {color:@R@;}
+window#waybar.left #custom-swaync.notification {color:@A@; box-shadow:inset 2px 0 @A@;}
+window#waybar.left #idle_inhibitor.activated {background-color:@D@;color:@B@;}
+window#waybar.top {background-color:alpha(@B@,@OP@);border-bottom:1px solid alpha(@A@,.22);}
+tooltip { color:@F@;background-color:@P@;border:1px solid alpha(@A@,.32);border-radius:10px; }
+tooltip label {color:@F@;padding:6px;font-family:"Adwaita Sans";font-size:14px;}
+window#waybar #custom-capture.recording {
+  font-family: "JetBrainsMono Nerd Font Propo";
+  font-size: 15px; color:@B@; background-color:@R@;
+  border-radius:14px; padding:4px 0; margin:4px 7px;
+}
+window#waybar #custom-capture.idle {font-size:0;min-width:0;min-height:0;margin:0;padding:0;}

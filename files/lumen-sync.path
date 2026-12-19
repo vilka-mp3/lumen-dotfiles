@@ -1,0 +1,5 @@
+[Unit]
+Description=Watch Noctalia wallpaper and mode changes
+PartOf=graphical-session.target
+[Path]
+PathChanged=%h/.local/state/noctalia/settings.toml

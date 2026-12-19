@@ -1,0 +1,5 @@
+[Unit]
+Description=Lumen vertical Waybar
+PartOf=graphical-session.target
+[Service]
+ExecStart=%h/.local/bin/lumen bar
